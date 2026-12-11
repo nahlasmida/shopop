@@ -5,10 +5,11 @@
 | Java     | N/A         |
 
 This service provides the frontend for the retail store, serving the HTML UI and aggregating calls to the backend API components.
-the html yi
+the html service 
+
 ## Configuration
 
-The following environment variables are available for configuring the service:
+The following environment variables are available for configuring the services:
 
 | Name                              | Description                                                                                            | Default                 |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------- |
